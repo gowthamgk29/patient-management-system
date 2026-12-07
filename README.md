@@ -1,6 +1,6 @@
 # Patient Management System
 
-A microservices-based patient management system built with Spring Boot, implementing modern distributed architecture patterns including REST APIs, gRPC, event-driven communication, and API Gateway routing.
+A microservices-based patient management system built with Spring Boot, implementing modern distributed architecture patterns including REST APIs, gRPC, event-driven communication, and API Gateway routing...
 
 ## 📋 Table of Contents
 
